@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Gestionnaire des tâches
+GenericName=Moniteur système
+Comment=Surveillez les applications, processus et ressources système Linux
+Exec=gestionnaire-taches
+Icon=io.github.limule.GestionnaireTaches
+Terminal=false
+Categories=System;Monitor;
+StartupNotify=true
+X-AppImage-Version=1.0.0

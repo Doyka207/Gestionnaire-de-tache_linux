@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c71d8"/>
+      <stop offset="100%" stop-color="#1a5fb4"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.16" stroke-width="2">
+    <line x1="24" y1="42" x2="104" y2="42"/>
+    <line x1="24" y1="64" x2="104" y2="64"/>
+    <line x1="24" y1="86" x2="104" y2="86"/>
+    <line x1="48" y1="26" x2="48" y2="102"/>
+    <line x1="80" y1="26" x2="80" y2="102"/>
+  </g>
+  <path d="M 22 74 L 40 74 L 50 42 L 62 88 L 74 36 L 86 68 L 106 68 L 106 96 L 22 96 Z" fill="url(#wave)"/>
+  <path d="M 22 74 L 40 74 L 50 42 L 62 88 L 74 36 L 86 68 L 106 68"
+        fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.limule.GestionnaireTaches</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Gestionnaire des tâches</name>
+  <summary>Moniteur système Linux épuré inspiré du Gestionnaire des tâches Windows</summary>
+  <description>
+    <p>
+      Visualisez en temps réel les applications en cours d'exécution, les processus d'arrière-plan
+      et système, ainsi que l'utilisation du processeur, de la mémoire, des disques, du réseau et du GPU.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.limule.GestionnaireTaches.desktop</launchable>
+  <developer id="io.github.limule">
+    <name>Limule</name>
+  </developer>
+  <content_rating type="oars-1.1" />
+  <provides>
+    <binary>gestionnaire-taches</binary>
+  </provides>
+</component>
